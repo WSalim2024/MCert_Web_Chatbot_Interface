@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCert AI Chatbot Interface</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="main-container">
+        <div class="header">
+            <h1>🛡️ MCert Bot Interface</h1>
+            <p>System Status: <span id="status-indicator">Online</span></p>
+        </div>
+
+        <div class="chat-container" id="chat-box">
+            <div class="message bot-message">
+                Hello! I am your MCert Assistant. How can I help you today?
+            </div>
+        </div>
+
+        <div class="quick-replies">
+            <button onclick="quickReply('Reset Password')">🔑 Reset Password</button>
+            <button onclick="quickReply('System Status')">📊 System Status</button>
+            <button onclick="quickReply('Contact Support')">☎️ Contact Support</button>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="user-input" placeholder="Type your command here..." onkeypress="handleEnter(event)">
+            <button onclick="sendMessage()">Send 🚀</button>
+        </div>
+    </div>
+
+    <script src="chatbot.js"></script>
+</body>
+</html>
